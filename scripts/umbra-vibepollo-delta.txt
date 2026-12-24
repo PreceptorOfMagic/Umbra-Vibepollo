@@ -136,3 +136,4 @@ tools/CMakeLists.txt
 src_assets/windows/drivers/vhf-gamepad/install.ps1
 # nefconc built from audited source (Umbra's copy) instead of Vibepollo's downloaded binary
 src_assets/windows/drivers/sudovda/nefconc.exe
+.github/dependabot.yml  # removed: dependency versions follow Vibepollo's, so no update PRs here
